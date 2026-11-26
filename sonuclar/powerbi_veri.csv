@@ -1,0 +1,301 @@
+﻿kayit_id,tarih,makine,vardiya,serbest_metin,sure_dk,gercek_kategori,tahmin_baseline,tahmin_llm
+14,2026-08-03,CNC-06,Gece,CNC-06 operatör eğitimde iş başında kimse yok,19,Personel Eksikliği,Personel Eksikliği,Personel Eksikliği
+41,2026-08-04,CNC-02,Gündüz,"CNC-02 eksen sürücü hatası, tekrar tekrar durdu",85,Makine Arızası,Makine Arızası,Makine Arızası
+147,2026-08-04,CNC-03,Gündüz,"CNC-03 malzeme gelmeyince ayar yapıldı ama iş yine durdu, malzeme bekleniyor",23,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+275,2026-08-04,CNC-04,Gündüz,"CNC-04 mengene çeneleri değiştirildi, sıfırlama yapıldı",42,Ayar/Kalıp Değişimi,Diğer,Ayar/Kalıp Değişimi
+297,2026-08-04,CNC-03,Gece,"CNC-03 hammadde gec geldi, operator bosta bekledi",57,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+9,2026-08-05,CNC-06,Akşam,CNC-06 fikstür değişimi ve sıfır noktası ayarı,21,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+53,2026-08-05,CNC-01,Gündüz,"CNC-01 yag basinci dustu, ustabasi mudahale etti",121,Makine Arızası,Diğer,Makine Arızası
+269,2026-08-05,CNC-04,Gece,CNC-04 tezgah çalışmıyor,12,Diğer,Diğer,Makine Arızası
+28,2026-08-06,CNC-04,Gece,"CNC-04 program yükleme ve ayar, ardından kalıp ısınma beklendi",56,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+65,2026-08-06,CNC-04,Akşam,"CNC-04 kesici takim kirildi, mil ucu hasar gordu",120,Makine Arızası,Diğer,Makine Arızası
+84,2026-08-06,CNC-04,Akşam,"CNC-04 kalıp değişimi sonrası ölçü tutmadı, kalite bekleniyor",9,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+87,2026-08-06,CNC-04,Gece,"CNC-04 farkli olculu parcaya gecis, takimlar yenilendi",24,Ayar/Kalıp Değişimi,Kalite Sorunu,Ayar/Kalıp Değişimi
+160,2026-08-06,CNC-06,Akşam,CNC-06 vardiya amiri olmadigi icin is baslamadi,16,Personel Eksikliği,Diğer,Personel Eksikliği
+181,2026-08-06,CNC-05,Gündüz,"cnc-05 depodan çıkış yapılmadı, iş başlayamadı",43,Malzeme Bekleme,Diğer,Malzeme Bekleme
+215,2026-08-06,CNC-04,Akşam,CNC-04 durdu kontrol edildi,13,Diğer,Diğer,Diğer
+233,2026-08-06,CNC-03,Gece,"cnc-03 garip ses geliyor, usta bakti durdurdu",26,Makine Arızası,Diğer,Makine Arızası
+264,2026-08-06,CNC-02,Akşam,"CNC-02 operatör eksikliği ndeniyle planlı bakım ertelendi, makine boşta",17,Personel Eksikliği,Planlı Bakım,Personel Eksikliği
+108,2026-08-07,CNC-01,Akşam,cnc-01 aylik bakim kontrolu,47,Planlı Bakım,Planlı Bakım,Planlı Bakım
+273,2026-08-07,CNC-02,Gece,"CNC-02 alarm 2001 verdi, makine kilitlendi",98,Makine Arızası,Makine Arızası,Makine Arızası
+26,2026-08-10,CNC-04,Gündüz,cnc-04 bakım ekibi takvime göre kontrol yaptı,68,Planlı Bakım,Planlı Bakım,Planlı Bakım
+77,2026-08-10,CNC-03,Gündüz,"cnc-03 hammadde geç geldi, opr boşta bekledi",21,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+100,2026-08-10,CNC-04,Gündüz,"CNC-04 hammadde geç geldi, opratör boşta bekledi",75,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+141,2026-08-10,CNC-03,Akşam,CNC-0 ürün geçişi nedeniyle ayar,26,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+178,2026-08-10,CNC-04,Akşam,CNC-04 yeni iş için kalıp değişimi yapıldı,41,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+202,2026-08-10,CNC-01,Gündüz,"CNC-01 mengene çeneleri değiştirildi, sıfırlama yapıldı",24,Ayar/Kalıp Değişimi,Diğer,Ayar/Kalıp Değişimi
+284,2026-08-10,CNC-06,Gece,CNC-06 çapak sorunu nedeniyle kalite durdurdu,44,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+107,2026-08-11,CNC-06,Akşam,"cnc-06 farklı ölçülü parçaya geçiş, takımlar yenilendi",71,Ayar/Kalıp Değişimi,Kalite Sorunu,Ayar/Kalıp Değişimi
+128,2026-08-11,CNC-06,Akşam,CNC-06 kısa süreli duruş,13,Diğer,Diğer,Diğer
+157,2026-08-11,CNC-05,Gündüz,"CNC-05 operatör eksikliği nedeniyle planlı bakım ertelendi, makine boşta",43,Personel Eksikliği,Planlı Bakım,Personel Eksikliği
+35,2026-08-12,CNC-05,Gündüz,"CNC-05 program yukleme ve ayar, ardindan kalip isinma beklendi",21,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+46,2026-08-12,CNC-01,Akşam,CNC-01 durdu kontrol edildi,16,Diğer,Diğer,Diğer
+80,2026-08-12,CNC-04,Gece,"CNC-04 yeni modele gecildi, program yuklendi ve denendi",41,Ayar/Kalıp Değişimi,Diğer,Ayar/Kalıp Değişimi
+156,2026-08-12,CNC-05,Gece,"cnc-05 ayar yapıldı fakat ilk parça ölçü dıı, kalite onayı alınamadı",41,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+212,2026-08-12,CNC-03,Akşam,"CNC-03 malzeme sevkiyatı gecikti, iş durdu",51,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+218,2026-08-12,CNC-01,Gündüz,cnc-01 tedarikçiden gelen çubuklar daha ulaşmadı,101,Malzeme Bekleme,Diğer,Malzeme Bekleme
+247,2026-08-12,CNC-06,Gündüz,"CNC-06 için bar stok bitti, ikmal bekleniyor",12,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+248,2026-08-12,CNC-05,Gece,"cnc-05 eksen sürücü hatası, tekrar tekrar durdu",143,Makine Arızası,Makine Arızası,Makine Arızası
+49,2026-08-13,CNC-06,Gündüz,"CNC-06 alarm 2001 verdi, makine kilitlendi",77,Makine Arızası,Makine Arızası,Makine Arızası
+68,2026-08-13,CNC-06,Akşam,"cnc-06 kalıp değişimi sonrası ölçü tutmadı, kalite bekleniyor",23,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+83,2026-08-13,CNC-03,Gece,"cnc-03 program yukleme ve ayar, ardindan kalip isinma beklendi",20,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+119,2026-08-13,CNC-02,Gece,"CNC-02 surekli isiniyor, teknik servis cagrildi",135,Makine Arızası,Diğer,Makine Arızası
+120,2026-08-13,CNC-01,Gündüz,"CNC-01 kesici takim kirildi, mil ucu hasar gordu",92,Makine Arızası,Diğer,Makine Arızası
+126,2026-08-13,CNC-02,Gündüz,"CNC-02 sevk irsaliyesi bekleniyor, iş yok",37,Malzeme Bekleme,Diğer,Malzeme Bekleme
+216,2026-08-13,CNC-04,Akşam,"cnc-04 kesici takım kırıldı, mil ucu hasar gördü",117,Makine Arızası,Diğer,Makine Arızası
+263,2026-08-13,CNC-06,Akşam,CNC-06 tezgah çalışmıyor,8,Diğer,Diğer,Makine Arızası
+132,2026-08-14,CNC-05,Gece,"cnc-05 program yukleme ve ayar, ardindan kalip isinma beklendi",36,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+137,2026-08-14,CNC-04,Gündüz,CNC-04 aylık bakım kontrolü,71,Planlı Bakım,Planlı Bakım,Planlı Bakım
+194,2026-08-14,CNC-01,Gece,CNC-01 durdu kontrol edildi,40,Diğer,Diğer,Diğer
+207,2026-08-14,CNC-02,Gündüz,"CNC-02 mengene çeneleri değiştirildi, sıfırlama yapıldı",11,Ayar/Kalıp Değişimi,Diğer,Ayar/Kalıp Değişimi
+255,2026-08-14,CNC-03,Akşam,"CNC-03 numune uygunsuz çıktı, parti bekletildi",19,Kalite Sorunu,Diğer,Kalite Sorunu
+259,2026-08-14,CNC-06,Gece,"CNC-06 mengene çeneleri değiştirildi, sıfırlama yapıldı",45,Ayar/Kalıp Değişimi,Diğer,Ayar/Kalıp Değişimi
+270,2026-08-14,CNC-02,Gündüz,CNC-02 elektrik kesintisi,18,Diğer,Diğer,Makine Arızası
+3,2026-08-17,CNC-06,Gece,"cnc-06 hatalı parça tespit edildi, parti ayrıştırıldı",10,Kalite Sorunu,Makine Arızası,Kalite Sorunu
+111,2026-08-17,CNC-02,Gece,"CNC-02 personel hastalandı, yerine atama yapılmadı",11,Personel Eksikliği,Personel Eksikliği,Personel Eksikliği
+292,2026-08-17,CNC-05,Akşam,cnc-05 durdu kontrol edildi,9,Diğer,Diğer,Diğer
+169,2026-08-18,CNC-06,Gündüz,"CNC-06 alarm 2001 verd, makine kilitlendi",158,Makine Arızası,Makine Arızası,Makine Arızası
+183,2026-08-18,CNC-05,Gece,"cnc-05 malzeme gelmeyince ayar yapildi ama is yine durdu, malzeme bekleniyor",91,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+204,2026-08-18,CNC-04,Gündüz,"CNC-04 yeni modele gecildi, program yuklendi ve denendi",48,Ayar/Kalıp Değişimi,Diğer,Ayar/Kalıp Değişimi
+227,2026-08-18,CNC-06,Akşam,"CNC-06 bakım sırasında yağ kaçağı görüldü, makine kapatıldı",195,Makine Arızası,Planlı Bakım,Makine Arızası
+260,2026-08-18,CNC-05,Gece,"CNC-05 ayar yapildi fakat ilk parca olcu disi, kalite onayi alinamadi",29,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+295,2026-08-18,CNC-04,Akşam,CNC-04 operator mola uzadi makine bosta,30,Personel Eksikliği,Personel Eksikliği,Personel Eksikliği
+130,2026-08-19,CNC-01,Gündüz,CNC-01 ürün geçişi nedeniyle ayar,38,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+175,2026-08-19,CNC-04,Gece,CNC-04 program değişikliği ve parça ayarı,30,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+232,2026-08-19,CNC-03,Gece,"CNC-03 servo alarmi, operator de yoktu, bakim bekleniyor",110,Makine Arızası,Makine Arızası,Makine Arızası
+235,2026-08-19,CNC-01,Akşam,"CNC-01 malzeme sevkiyatı gecikti, iş durdu",57,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+7,2026-08-20,CNC-02,Gece,"CNC-02 ham parca gelmedi, bekleme",69,Malzeme Bekleme,Diğer,Malzeme Bekleme
+60,2026-08-20,CNC-03,Gündüz,cnc-03 is emri icin gerekli parcalar hazir degil,91,Malzeme Bekleme,Diğer,Malzeme Bekleme
+151,2026-08-20,CNC-06,Gündüz,CNC-06 operator egitime is basinda kimse yok,31,Personel Eksikliği,Personel Eksikliği,Personel Eksikliği
+274,2026-08-20,CNC-01,Gece,"CNC-01 ham parca gelmedi, bekleme",81,Malzeme Bekleme,Diğer,Malzeme Bekleme
+21,2026-08-21,CNC-02,Gündüz,"CNC-02 opeator eksikligi nedeniyle planli bakim ertelendi, makine bosta",23,Personel Eksikliği,Planlı Bakım,Personel Eksikliği
+55,2026-08-21,CNC-04,Gündüz,"CNC-04 kalıp değişimi sonrası ölçü tutmadı, kalite bekleniyor",25,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+86,2026-08-21,CNC-03,Gece,"CNC-03 bakim sirasinda yag kacagi goruldu, makine kapatildi",60,Makine Arızası,Planlı Bakım,Makine Arızası
+135,2026-08-21,CNC-01,Gece,"CNC-01 farklı ölçülü parçaya geçiş, takımlar yenilendi",21,Ayar/Kalıp Değişimi,Kalite Sorunu,Ayar/Kalıp Değişimi
+262,2026-08-21,CNC-06,Akşam,cnc-06 hidrolik yag kaciriyor makine durdu,70,Makine Arızası,Diğer,Makine Arızası
+17,2026-08-24,CNC-05,Gündüz,CNC-05 spindle motoru asiri isindi durdu,120,Makine Arızası,Diğer,Makine Arızası
+59,2026-08-24,CNC-06,Akşam,"cnc-06 program yükleme ve ayar, ardından kalıp ısınma beklendi",21,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+75,2026-08-24,CNC-04,Akşam,"CNC-04 mengene ceneleri degistiildi, sifirlama yapildi",24,Ayar/Kalıp Değişimi,Diğer,Ayar/Kalıp Değişimi
+112,2026-08-24,CNC-03,Gece,cnc-03 spindle motoru asiri isindi durdu,245,Makine Arızası,Diğer,Makine Arızası
+131,2026-08-24,CNC-04,Gündüz,"CNC-04 bakım sırasında yağ kaçağı görüldü, makine kapatıldı",52,Makine Arızası,Planlı Bakım,Makine Arızası
+242,2026-08-24,CNC-04,Akşam,CNC-04 hidrolik yağ kaçırıyr makine durdu,76,Makine Arızası,Diğer,Makine Arızası
+243,2026-08-24,CNC-03,Gündüz,"CNC-03 tolerans dışı ölçü, kalite müdahalesi",27,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+257,2026-08-24,CNC-02,Gece,"CNC-02 servo alarmı, operatör de yoktu, bakım bekleniyor",244,Makine Arızası,Makine Arızası,Makine Arızası
+267,2026-08-24,CNC-06,Gece,CNC-06 sebebi belirtilmedi durdu,12,Diğer,Diğer,Diğer
+287,2026-08-24,CNC-04,Gece,"CNC-04 sevk irsaliyesi bekleniyor, iş yok",50,Malzeme Bekleme,Diğer,Malzeme Bekleme
+291,2026-08-24,CNC-01,Gece,CNC-01 durdu kontrol edildi,13,Diğer,Diğer,Diğer
+93,2026-08-25,CNC-05,Gündüz,"cnc-05 olcu kontrolunde sapma goruldu, uretim durduruldu",31,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+223,2026-08-25,CNC-04,Gece,CNC-04 bilinmeyen nedenle dakikalarca bekledi,20,Diğer,Diğer,Diğer
+228,2026-08-25,CNC-05,Gece,"CNC-05 periyodik bakım, soğutma sıvısı değişimi",30,Planlı Bakım,Planlı Bakım,Planlı Bakım
+271,2026-08-25,CNC-03,Akşam,"CNC-03 hammadde geç geldi, operatör boşta bekledi",41,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+103,2026-08-26,CNC-02,Gündüz,CNC-02 soğutma pompası arızalandı,73,Makine Arızası,Makine Arızası,Makine Arızası
+189,2026-08-26,CNC-04,Gündüz,"CNC-04 bakim sirasinda yag kacagi goruldu, makine kapatildi",98,Makine Arızası,Planlı Bakım,Makine Arızası
+193,2026-08-26,CNC-06,Gece,"CNC-06 farkli olculu parcaya gecis, takimlar yenilendi",52,Ayar/Kalıp Değişimi,Kalite Sorunu,Ayar/Kalıp Değişimi
+230,2026-08-26,CNC-06,Akşam,CNC-06 tezgah calismiyor,9,Diğer,Diğer,Makine Arızası
+281,2026-08-26,CNC-01,Gündüz,CNC-01 yeni is icin kalip degisimi yapildi,64,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+6,2026-08-27,CNC-06,Gündüz,CNC-06 kontrol paneli dondu reset atıldı,59,Makine Arızası,Diğer,Makine Arızası
+89,2026-08-27,CNC-02,Gece,CNC-02 tezgah çalışmıyor,26,Diğer,Diğer,Makine Arızası
+150,2026-08-27,CNC-04,Gece,"CNC-04 ham parca gelmedi, bekleme",39,Malzeme Bekleme,Diğer,Malzeme Bekleme
+179,2026-08-27,CNC-02,Akşam,"CNC-02 servo alarmı, operatör de yoktu, bakım bekleniyor",245,Makine Arızası,Makine Arızası,Makine Arızası
+240,2026-08-27,CNC-03,Gece,CNC-03 tezgah çalışmıyor,10,Diğer,Diğer,Makine Arızası
+258,2026-08-27,CNC-01,Gündüz,CNC-01 fikstür değişimi ve sıfır noktası ayarı,43,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+43,2026-08-28,CNC-01,Gündüz,cnc-01 spindle motoru aşırı ısındı durdu,124,Makine Arızası,Diğer,Makine Arızası
+146,2026-08-28,CNC-01,Akşam,cnc-01 yıllık revizyon programı kapsamında durdu,296,Planlı Bakım,Diğer,Planlı Bakım
+31,2026-08-31,CNC-05,Akşam,"cnc-05 hammadde gec geldi, operator bosta bekledi",63,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+32,2026-08-31,CNC-02,Gündüz,CNC-02 capak sorunu nedeniyle kalite durdurdu,26,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+97,2026-08-31,CNC-03,Gündüz,CNC-03 takım değiştirici sıkıştı,63,Makine Arızası,Diğer,Makine Arızası
+125,2026-08-31,CNC-05,Gece,"cnc-05 kesici takım kırıldı, mil ucu hsar gördü",124,Makine Arızası,Diğer,Makine Arızası
+140,2026-08-31,CNC-04,Akşam,CNC-04 yarı mamul önceki istasyondan gelmedi,41,Malzeme Bekleme,Diğer,Malzeme Bekleme
+154,2026-08-31,CNC-03,Gündüz,"CNC-03 sürekli ısınıyor, teknik servis çağrıldı",82,Makine Arızası,Diğer,Makine Arızası
+211,2026-08-31,CNC-02,Gece,CNC-02 aylık bakım kontrolü,93,Planlı Bakım,Planlı Bakım,Planlı Bakım
+241,2026-08-31,CNC-06,Gündüz,CNC-06 hidrolik yağ kaçırıyor makine durdu,105,Makine Arızası,Diğer,Makine Arızası
+282,2026-08-31,CNC-01,Gündüz,CNC-01 program değişikliği ve parça ayarı,42,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+290,2026-08-31,CNC-05,Akşam,CNC-05 opr izinli yerine kimse atanmadi,24,Personel Eksikliği,Diğer,Personel Eksikliği
+24,2026-09-01,CNC-04,Gündüz,CNC-04 planlı bakım yapıldı,31,Planlı Bakım,Planlı Bakım,Planlı Bakım
+142,2026-09-01,CNC-01,Gece,CNC-01 paletler hazır değil forklift bekleniyor,83,Malzeme Bekleme,Diğer,Malzeme Bekleme
+186,2026-09-01,CNC-06,Gece,CNC-06 setup ve ilk arça ayarı,91,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+238,2026-09-01,CNC-06,Akşam,"cnc-06 tolerans dışı ölçü, kalite müdahalesi",48,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+280,2026-09-01,CNC-04,Gece,"cnc-04 kalıp değişimi sonrası ölçü tutmadı, kalite bekleniyor",27,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+4,2026-09-02,CNC-04,Akşam,CNC-04 tatbikat nedeniyle genel durma,16,Diğer,Diğer,Diğer
+44,2026-09-02,CNC-02,Gece,"cnc-02 bakım sırasında yağ kaçağı görüldü, makine kapatıldı",102,Makine Arızası,Planlı Bakım,Makine Arızası
+76,2026-09-02,CNC-05,Akşam,"CNC-05 personel hastalandi, yerine atama yapilmadi",20,Personel Eksikliği,Personel Eksikliği,Personel Eksikliği
+143,2026-09-02,CNC-01,Gündüz,"CNC-01 üretilen parçalar şablona uymadı, müdür onayı bekleniyor",12,Kalite Sorunu,Diğer,Kalite Sorunu
+185,2026-09-02,CNC-04,Gündüz,CNC-04 eni iş için kalıp değişimi yapıldı,66,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+286,2026-09-02,CNC-04,Gece,cnc-04 urun gecisi nedeniyle ayar,35,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+73,2026-09-03,CNC-01,Gece,CNC-01 urun gecisi nedeniyle ayar,55,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+82,2026-09-03,CNC-06,Gündüz,"CNC-06 yeni modele geçildi, program yüklendi ve denendi",43,Ayar/Kalıp Değişimi,Diğer,Ayar/Kalıp Değişimi
+98,2026-09-03,CNC-04,Gece,CNC-04 hammadde gelmedi depoda bekleniyor,28,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+127,2026-09-03,CNC-01,Gece,"cnc-01 farkli olculu parcaya gecis, takimlar yenilendi",47,Ayar/Kalıp Değişimi,Kalite Sorunu,Ayar/Kalıp Değişimi
+144,2026-09-03,CNC-05,Gündüz,cnc-05 takım ofset ayarı yapıldı,112,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+288,2026-09-03,CNC-01,Gündüz,"CNC-01 malzeme gelmeyince ayar yapıldı ama iş yine durdu, malzeme bekleniyor",98,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+8,2026-09-04,CNC-03,Akşam,"cnc-03 yüzey pürüzlülüğü tutmadı, kalite kontrol çağrıldı",59,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+27,2026-09-04,CNC-02,Akşam,CNC-02 tedarikciden gelen cubuklar daha ulasmadi,50,Malzeme Bekleme,Diğer,Malzeme Bekleme
+54,2026-09-04,CNC-04,Akşam,CNC-04 setup ve ilk parça ayarı,33,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+106,2026-09-04,CNC-02,Gece,"CNC-02 personel hastalandi, yerine atama yapilmadi",23,Personel Eksikliği,Personel Eksikliği,Personel Eksikliği
+109,2026-09-04,CNC-03,Akşam,"CNC-03 ham parça gelmedi, bekleme",56,Malzeme Bekleme,Diğer,Malzeme Bekleme
+197,2026-09-04,CNC-04,Gece,cnc-04 temizlik icin durduruldu,11,Diğer,Diğer,Diğer
+279,2026-09-04,CNC-03,Gece,"CNC-03 için bar stok bitti,ikmal bekleniyor",34,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+294,2026-09-04,CNC-05,Akşam,"cnc-05 servo alarmi, operator de yoktu, bakim bekleniyor",136,Makine Arızası,Makine Arızası,Makine Arızası
+299,2026-09-04,CNC-06,Gündüz,cnc-06 yillik revizyon programi kapsaminda durdu,49,Planlı Bakım,Diğer,Planlı Bakım
+30,2026-09-07,CNC-01,Gündüz,"cnc-01 servo alarmı verdi, elektrikçi bekleniyor",111,Makine Arızası,Makine Arızası,Makine Arızası
+92,2026-09-07,CNC-05,Akşam,"CNC-05 mengene çeneleri değiştirildi, sıfırlama yapıldı",13,Ayar/Kalıp Değişimi,Diğer,Ayar/Kalıp Değişimi
+123,2026-09-07,CNC-01,Gece,"CNC-01 yuzey puruzlulugu tutmadi, kalite kontrol cagrildi",15,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+188,2026-09-07,CNC-01,Gece,"CNC-01 kalıp değişimi sonrası ölçü tutmadı, kalite bekleniyor",27,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+219,2026-09-07,CNC-01,Gece,CNC-01 ürün geçişi nedeniyle ayar,22,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+134,2026-09-08,CNC-02,Gece,"cnc-02 bakım sırasında yağ kaçağı görüldü, makine kapatıldı",379,Makine Arızası,Planlı Bakım,Makine Arızası
+225,2026-09-08,CNC-02,Gündüz,"CNC-02 eksen surucu hatsi, tekrar tekrar durdu",229,Makine Arızası,Diğer,Makine Arızası
+252,2026-09-08,CNC-04,Akşam,cnc-04 durdu kontrol edildi,31,Diğer,Diğer,Diğer
+300,2026-09-08,CNC-04,Gece,CNC-04 aylık bakım kontrolü,26,Planlı Bakım,Planlı Bakım,Planlı Bakım
+11,2026-09-09,CNC-06,Gece,CNC-06 sogutma pompasi arizalandi,154,Makine Arızası,Makine Arızası,Makine Arızası
+23,2026-09-09,CNC-05,Akşam,"cnc-05 ölçü kontrolünde sapma görüldü, üretim durduruldu",48,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+115,2026-09-09,CNC-03,Gece,"CNC-03 malzeme sevkiyati gecikti, is durdu",64,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+192,2026-09-09,CNC-05,Gündüz,"CNC-05 servo alarmi, operator de yoktu, bakim bekleniyor",85,Makine Arızası,Makine Arızası,Makine Arızası
+20,2026-09-10,CNC-06,Gündüz,CNC-06 program değişikliği ve parça ayarı,65,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+289,2026-09-10,CNC-01,Gece,"CNC-01 ayar yapıldı fakat ilk arça ölçü dışı, kalite onayı alınamadı",33,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+56,2026-09-11,CNC-06,Gece,"CNC-06 ilk parça ölçü dışı çıktı, kalite onayı bekleniyor",12,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+138,2026-09-11,CNC-02,Gece,"CNC-02 hammadde geç geldi, operatör boşta bekledi",87,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+153,2026-09-11,CNC-05,Gündüz,"cnc-5 kesici takım kırıldı, mil ucu hasar gördü",44,Makine Arızası,Diğer,Makine Arızası
+245,2026-09-11,CNC-06,Gece,"cnc-06 ayar yapıldı fakat ilk parça ölçü dışı, kalite onayı alınamadı",50,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+81,2026-09-14,CNC-02,Akşam,"CNC-02 garip ses geliyor, usta baktı durdurdu",284,Makine Arızası,Diğer,Makine Arızası
+104,2026-09-14,CNC-03,Akşam,"CNC-03 mengene çeneleri değiştirildi, sıfırlama yapıldı",17,Ayar/Kalıp Değişimi,Diğer,Ayar/Kalıp Değişimi
+10,2026-09-15,CNC-04,Akşam,"CNC-04 bakım sırasında yağ kaçağı görüldü, makine kapatıldı",116,Makine Arızası,Planlı Bakım,Makine Arızası
+63,2026-09-15,CNC-05,Gündüz,CNC-05 iş emri için gerekli parçalar hazır değil,26,Malzeme Bekleme,Diğer,Malzeme Bekleme
+190,2026-09-15,CNC-03,Gece,"CNC-03 ham parça gelmedi, bekleme",77,Malzeme Bekleme,Diğer,Malzeme Bekleme
+198,2026-09-15,CNC-01,Gündüz,"cnc-01 ayar yapıldı fakat ilk parça ölçü dışı, kalite onayı alınamadı",73,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+237,2026-09-15,CNC-02,Gündüz,CNC-02 bilinmeyen nedenle dakikalarca bekledi,10,Diğer,Diğer,Diğer
+293,2026-09-15,CNC-03,Gece,CNC-03 tedarikçiden gelen çubuklar daha ulaşmadı,28,Malzeme Bekleme,Diğer,Malzeme Bekleme
+102,2026-09-16,CNC-04,Gece,CNC-04 tedarikciden gelen cubuklar daha ulasmadi,31,Malzeme Bekleme,Diğer,Malzeme Bekleme
+249,2026-09-16,CNC-02,Akşam,CNC-02 vardiya amiri olmadigi icin is baslamadi,27,Personel Eksikliği,Diğer,Personel Eksikliği
+276,2026-09-16,CNC-05,Gece,"CNC-05 ilk parca olcu disi cikti, kalite onayi bekleniyor",38,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+29,2026-09-17,CNC-06,Gündüz,"cnc-06 garip ses geliyor, usta bakti durdurdu",138,Makine Arızası,Diğer,Makine Arızası
+79,2026-09-17,CNC-01,Akşam,CNC-01 durdu kontrol edildi,6,Diğer,Diğer,Diğer
+121,2026-09-17,CNC-03,Gece,"cnc-03 uretilen parcalar sablona uymadi, mudur onayi bekleniyor",16,Kalite Sorunu,Diğer,Kalite Sorunu
+196,2026-09-17,CNC-05,Akşam,CNC-05 tezgah çalışmıyor,14,Diğer,Diğer,Makine Arızası
+261,2026-09-17,CNC-06,Akşam,"CNC-06 olcu kontrolunde sapma goruldu, uretim durduruldu",53,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+277,2026-09-17,CNC-06,Akşam,"cnc-06 malzeme sevkiyati gecikti, is durdu",18,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+1,2026-09-18,CNC-06,Gündüz,"cnc-06 ayar yapildi fakat ilk parca olcu disi, kalite onayi alinamadi",37,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+64,2026-09-18,CNC-04,Gündüz,"CNC-04 personel hastalandı, yerine atama yapılmadı",39,Personel Eksikliği,Personel Eksikliği,Personel Eksikliği
+209,2026-09-18,CNC-03,Akşam,"CNC-03 yağ basıncı düştü, ustabaşı müdahale etti",213,Makine Arızası,Diğer,Makine Arızası
+272,2026-09-18,CNC-06,Akşam,CNC-06 tedarikçiden gelen çubuklar daha ulaşmadı,131,Malzeme Bekleme,Diğer,Malzeme Bekleme
+5,2026-09-21,CNC-05,Akşam,"CNC-05 kalıp değişimi sonrası ölçü tutmadı, kalite bekleniyor",26,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+13,2026-09-21,CNC-06,Gündüz,"CNC-06 için bar stok bitti, ikmal bekleniyor",88,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+50,2026-09-21,CNC-04,Gündüz,CNC-04 takım değiştirici sıkıştı,49,Makine Arızası,Diğer,Makine Arızası
+88,2026-09-21,CNC-06,Gündüz,"cnc-06 bakım sırasında yağ kaçağı görüldü, makine kapatıldı",87,Makine Arızası,Planlı Bakım,Makine Arızası
+184,2026-09-21,CNC-06,Gündüz,"CNC-06 operator eksikligi nedeniyle planli bakim ertelendi, makine bosta",34,Personel Eksikliği,Planlı Bakım,Personel Eksikliği
+206,2026-09-21,CNC-02,Akşam,CNC-02 koruyucu bakım planı gereği duruş,75,Planlı Bakım,Planlı Bakım,Planlı Bakım
+217,2026-09-21,CNC-06,Akşam,"CNC-06 personel hastalandı, yerine atama yapılmadı",13,Personel Eksikliği,Personel Eksikliği,Personel Eksikliği
+94,2026-09-22,CNC-01,Gündüz,"cnc-01 hammadde geç geldi, operatör boşta bekledi",118,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+105,2026-09-22,CNC-03,Akşam,"CNC-03 personel hastalandı, yerine atama yapılmadı",59,Personel Eksikliği,Personel Eksikliği,Personel Eksikliği
+116,2026-09-22,CNC-03,Akşam,CNC-03 temizlik icin durduruldu,14,Diğer,Diğer,Diğer
+195,2026-09-22,CNC-06,Gündüz,cnc-06 spindle motoru asiri isindi durdu,40,Makine Arızası,Diğer,Makine Arızası
+45,2026-09-23,CNC-05,Akşam,"cnc-05 numune uygunsuz cikti, parti bekletildi",25,Kalite Sorunu,Diğer,Kalite Sorunu
+155,2026-09-23,CNC-05,Akşam,"cnc-05 garip ses geliyor, usta baktı durdurdu",69,Makine Arızası,Diğer,Makine Arızası
+221,2026-09-23,CNC-02,Akşam,"CNC-02 mengene ceneleri degistirildi, sifirlama yapildi",35,Ayar/Kalıp Değişimi,Diğer,Ayar/Kalıp Değişimi
+118,2026-09-24,CNC-01,Akşam,"CNC-01 garip ses geliyor, usta baktı durdurdu",206,Makine Arızası,Diğer,Makine Arızası
+40,2026-09-25,CNC-03,Gece,"CNC-03 bakım sırasında yağ kaçağı görüldü, makine kapatıldı",73,Makine Arızası,Planlı Bakım,Makine Arızası
+52,2026-09-25,CNC-05,Akşam,"CNC-05 yağ basıncı düştü, ustabaşı müdahale etti",95,Makine Arızası,Diğer,Makine Arızası
+159,2026-09-25,CNC-04,Akşam,"CNC-04 depodan çıkış yapılmadı, iş başlayamadı",46,Malzeme Bekleme,Diğer,Malzeme Bekleme
+161,2026-09-25,CNC-05,Gece,cnc-0 tezgah çalışmıyor,17,Diğer,Diğer,Makine Arızası
+164,2026-09-25,CNC-06,Gündüz,"CNC-06 malzeme gelmeyince ayar yapildi ama is yine durdu, malzeme bekleniyor",106,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+171,2026-09-25,CNC-05,Gündüz,CNC-05 bakım ekibi takvime göre kontrol yaptı,69,Planlı Bakım,Planlı Bakım,Planlı Bakım
+285,2026-09-25,CNC-06,Gece,cnc-06 planli bakim yapildi,107,Planlı Bakım,Planlı Bakım,Planlı Bakım
+12,2026-09-28,CNC-04,Gündüz,cnc-04 kalite kontrol numune ölçümü için durdu,28,Kalite Sorunu,Kalite Sorunu,Diğer
+158,2026-09-28,CNC-03,Akşam,"CNC-03 hammadde gec geldi, opr bosta bekledi",49,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+182,2026-09-28,CNC-04,Gece,"CNC-04 olcu kontrolunde sapma goruldu, uretim durduruldu",26,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+67,2026-09-29,CNC-03,Gündüz,CNC-03 vardiya amiri olmadigi icin is baslamadi,26,Personel Eksikliği,Diğer,Personel Eksikliği
+145,2026-09-29,CNC-03,Gece,"CNC-03 ham parça gelmedi, bekleme",24,Malzeme Bekleme,Diğer,Malzeme Bekleme
+165,2026-09-29,CNC-03,Akşam,"CNC-03 kesici uç stokta yok, tedarik beklenyor",29,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+203,2026-09-29,CNC-03,Gündüz,"CNC-03 farklı ölçülü paçaya geçiş, takımlar yenilendi",24,Ayar/Kalıp Değişimi,Kalite Sorunu,Ayar/Kalıp Değişimi
+208,2026-09-29,CNC-06,Gece,CNC-0 makineyi kullanacak eleman bulunamadı,34,Personel Eksikliği,Diğer,Personel Eksikliği
+253,2026-09-29,CNC-04,Akşam,"CNC-04 üretilen parçalar şablona uymadı, müdür onayı bekleniyor",20,Kalite Sorunu,Diğer,Kalite Sorunu
+48,2026-09-30,CNC-06,Gündüz,CNC-06 paletler hazır değil forklift bekleniyor,57,Malzeme Bekleme,Diğer,Malzeme Bekleme
+72,2026-09-30,CNC-06,Akşam,"CNC-06 için bar stok bitti, ikmal bekleniyor",50,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+149,2026-09-30,CNC-05,Akşam,"CNC-05 kalip degisimi sonrasi ocu tutmadi, kalite bekleniyor",82,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+167,2026-09-30,CNC-02,Akşam,"CNC-02 sürekli ısınıyor, teknik servis çağrıldı",182,Makine Arızası,Diğer,Makine Arızası
+168,2026-09-30,CNC-02,Gece,"CNC-02 servo alarmi verdi, elektrikci bekleniyor",123,Makine Arızası,Makine Arızası,Makine Arızası
+265,2026-09-30,CNC-04,Gece,cnc-04 koruyucu bakim plani geregi durus,54,Planlı Bakım,Planlı Bakım,Planlı Bakım
+51,2026-10-01,CNC-03,Gündüz,CNC-03 durdu kontrol edildi,19,Diğer,Diğer,Diğer
+70,2026-10-01,CNC-01,Akşam,cnc-01 kalite kontrol numune ölçümü için durdu,77,Kalite Sorunu,Kalite Sorunu,Diğer
+110,2026-10-01,CNC-06,Akşam,CNC-06 bakım ekibi takvime göre kontrol yaptı,66,Planlı Bakım,Planlı Bakım,Planlı Bakım
+113,2026-10-01,CNC-04,Gündüz,"cnc-04 yag basinci dustu, ustabasi mudahale etti",76,Makine Arızası,Diğer,Makine Arızası
+117,2026-10-01,CNC-05,Gece,"CNC-05 ayar yapildi fakat ilk parca olcu disi, kalite onay alinamadi",29,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+124,2026-10-01,CNC-03,Akşam,CNC-03 durdu kontrol edildi,15,Diğer,Diğer,Diğer
+174,2026-10-01,CNC-02,Gece,CNC-02 program değişikliği ve parça ayarı,78,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+222,2026-10-01,CNC-05,Gündüz,CNC-05 kısa sreli duruş,24,Diğer,Diğer,Diğer
+96,2026-10-02,CNC-01,Akşam,"CNC-01 personel hastalandi, yerine atama yapilmadi",13,Personel Eksikliği,Personel Eksikliği,Personel Eksikliği
+210,2026-10-02,CNC-06,Gündüz,"CNC-06 olcu kontrolunde sapma goruldu, uretim durduruldu",50,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+278,2026-10-02,CNC-03,Gündüz,CNC-03 durdu kontrol edildi,5,Diğer,Diğer,Diğer
+2,2026-10-05,CNC-05,Gece,cnc-05 yeni is icin kalip degisimi yapildi,52,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+101,2026-10-05,CNC-01,Akşam,"cnc-01 için bar stok bitti, ikmal bekleniyor",41,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+152,2026-10-05,CNC-03,Gündüz,"CNC-03 servo alarmi, operator de yoktu, bakim bekleniyor",77,Makine Arızası,Makine Arızası,Makine Arızası
+187,2026-10-05,CNC-02,Akşam,"CNC-02 ölçü kontrolünde sapma görüldü, üretim durduruldu",50,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+200,2026-10-05,CNC-06,Gece,cnc-06 planlı bakım yapıldı,34,Planlı Bakım,Planlı Bakım,Planlı Bakım
+22,2026-10-06,CNC-01,Gece,cnc-01 setup ve ilk parça ayarı,22,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+47,2026-10-06,CNC-05,Gece,"cnc-05 kalıp değişimi sonrası ölçü tutmadı, kalite bekleniyor",45,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+139,2026-10-06,CNC-05,Gündüz,CNC-05 bakım ekibi takvime göre kontrol yaptı,41,Planlı Bakım,Planlı Bakım,Planlı Bakım
+172,2026-10-06,CNC-05,Akşam,CNC-05 kalite kontrol numune olcumu icin durdu,27,Kalite Sorunu,Kalite Sorunu,Diğer
+226,2026-10-06,CNC-04,Gündüz,"CNC-04 üretilen parçalar şablona uymadı, müdür onayı bekleniyor",33,Kalite Sorunu,Diğer,Kalite Sorunu
+236,2026-10-06,CNC-03,Gündüz,"cnc-03 kalıp değişimi sonrası ölçü tutmadı, kalite bekleniyor",47,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+69,2026-10-07,CNC-06,Gece,"cnc-06 bakım sırasında yağ kaçağı görüldü, makine kapatıldı",107,Makine Arızası,Planlı Bakım,Makine Arızası
+266,2026-10-07,CNC-02,Gündüz,CNC-02 urun gecisi nedeniyle ayar,42,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+58,2026-10-08,CNC-04,Gündüz,cnc-04 kısa süreli duruş,18,Diğer,Diğer,Diğer
+246,2026-10-08,CNC-05,Gündüz,"CNC-05 yeni modele geçildi, program yüklendi ve denendi",17,Ayar/Kalıp Değişimi,Diğer,Ayar/Kalıp Değişimi
+254,2026-10-08,CNC-01,Gündüz,"cnc-01 program yükleme ve ayar, ardından kalıp ısınma beklendi",25,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+18,2026-10-09,CNC-02,Gündüz,CNC-02 planli bakim yapildi,47,Planlı Bakım,Planlı Bakım,Planlı Bakım
+37,2026-10-09,CNC-05,Gündüz,CNC-05 bakim ekibi takvie gore kontrol yapti,65,Planlı Bakım,Planlı Bakım,Planlı Bakım
+61,2026-10-09,CNC-04,Gece,cnc-04 koruyucu bakım planı gereği duruş,90,Planlı Bakım,Planlı Bakım,Planlı Bakım
+71,2026-10-09,CNC-04,Akşam,"CNC-04 hatali parca tespit edildi, parti ayristirildi",18,Kalite Sorunu,Makine Arızası,Kalite Sorunu
+148,2026-10-09,CNC-06,Gece,CNC-06 yeni sipariş için hazırlık ve ayar,42,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+229,2026-10-09,CNC-04,Akşam,"cnc-04 bakim sirasinda yag kacagi goruldu, makine kapatildi",39,Makine Arızası,Planlı Bakım,Makine Arızası
+234,2026-10-09,CNC-05,Gündüz,"CNC-05 bakim sirasinda yag kacagi goruldu, makine kapatildi",97,Makine Arızası,Planlı Bakım,Makine Arızası
+244,2026-10-09,CNC-06,Akşam,"CNC-06 ayar yapildi fakat ilk parca olcu disi, kalite onayi alinamadi",29,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+42,2026-10-12,CNC-06,Gece,"CNC-06 personel hastalandı, yerine atama yapılmadı",13,Personel Eksikliği,Personel Eksikliği,Personel Eksikliği
+78,2026-10-12,CNC-06,Gündüz,"CNC-06 yeni modele geçildi, program yüklendi ve denendi",30,Ayar/Kalıp Değişimi,Diğer,Ayar/Kalıp Değişimi
+91,2026-10-12,CNC-04,Akşam,"CNC-04 bakım ırasında yağ kaçağı görüldü, makine kapatıldı",87,Makine Arızası,Planlı Bakım,Makine Arızası
+170,2026-10-12,CNC-03,Gündüz,CNC-03 vardiya amiri olmadigi icin is baslamadi,13,Personel Eksikliği,Diğer,Personel Eksikliği
+173,2026-10-12,CNC-01,Akşam,"CNC-01 kesici takım kırıldı, mil ucu hasar gördü",82,Makine Arızası,Diğer,Makine Arızası
+201,2026-10-12,CNC-06,Akşam,"cnc-06 operatör eksikliği nedeniyle planlı bakım ertelendi, makine boşta",25,Personel Eksikliği,Planlı Bakım,Personel Eksikliği
+296,2026-10-12,CNC-03,Akşam,CNC-03 tezgah çalışmıyor,12,Diğer,Diğer,Makine Arızası
+298,2026-10-12,CNC-04,Akşam,"cnc-04 eksen sürücü hatası, tekrar tekrar durdu",158,Makine Arızası,Makine Arızası,Makine Arızası
+34,2026-10-13,CNC-01,Gece,CNC-01 kontrol paneli dondu reset atildi,216,Makine Arızası,Diğer,Makine Arızası
+85,2026-10-13,CNC-04,Gece,"cnc-04 servoalarmı, operatör de yoktu, bakım bekleniyor",110,Makine Arızası,Makine Arızası,Makine Arızası
+162,2026-10-13,CNC-05,Gece,"CNC-05 sürekli ısınıyor, teknik servis çağrıldı",446,Makine Arızası,Diğer,Makine Arızası
+231,2026-10-13,CNC-01,Gündüz,CNC-01 iş emri için gerekli parçalar hazır değil,60,Malzeme Bekleme,Diğer,Malzeme Bekleme
+239,2026-10-13,CNC-04,Gündüz,cnc-04 vardiya amiri olmadığı için iş başlamadı,33,Personel Eksikliği,Diğer,Personel Eksikliği
+95,2026-10-14,CNC-02,Akşam,cnc-02 yıllık revizyon programı kapsamında durdu,103,Planlı Bakım,Diğer,Planlı Bakım
+191,2026-10-14,CNC-04,Gündüz,"CNC-04 yağ basıncı düştü, ustabaşı müdahae etti",146,Makine Arızası,Diğer,Makine Arızası
+250,2026-10-14,CNC-04,Gündüz,"CNC-04 numune uygunsuz çıktı, parti bekletildi",66,Kalite Sorunu,Diğer,Kalite Sorunu
+15,2026-10-15,CNC-06,Gece,"CNC-06 program yükleme ve ayar, ardından kalıp ısınma beklendi",28,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+66,2026-10-15,CNC-04,Akşam,"CNC-04 farkli olculu parcaya gecis, takimlar yenilendi",25,Ayar/Kalıp Değişimi,Kalite Sorunu,Ayar/Kalıp Değişimi
+180,2026-10-15,CNC-06,Gündüz,cnc-06 tedarikçiden gelen çubuklar daha ulaşmadı,72,Malzeme Bekleme,Diğer,Malzeme Bekleme
+224,2026-10-15,CNC-05,Akşam,"cnc-05 operatör yok, vardiya eksik",22,Personel Eksikliği,Personel Eksikliği,Personel Eksikliği
+36,2026-10-16,CNC-06,Akşam,cnc-06 program degisikligi ve parca ayari,13,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+62,2026-10-16,CNC-06,Akşam,"cnc-06 hammadde geç geldi, operatör boşta bekledi",26,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+129,2026-10-16,CNC-05,Akşam,CNC-05 operator egitimde is basinda kimse yok,22,Personel Eksikliği,Personel Eksikliği,Personel Eksikliği
+136,2026-10-16,CNC-01,Akşam,CNC-01 bakım ekibi takvime göre kntrol yaptı,26,Planlı Bakım,Planlı Bakım,Planlı Bakım
+176,2026-10-16,CNC-02,Gece,"CNC-02 ilk parça ölçü dışı çıktı, kalite onayı bekleniyor",37,Kalite Sorunu,Kalite Sorunu,Kalite Sorunu
+199,2026-10-16,CNC-01,Akşam,"CNC-01 servo alarmı, operatör de yoktu, bakım ekleniyor",134,Makine Arızası,Makine Arızası,Makine Arızası
+283,2026-10-16,CNC-02,Akşam,"cnc-02 üretilen parçalar şablona uymadı, müdür onayı bekleniyor",27,Kalite Sorunu,Diğer,Kalite Sorunu
+122,2026-10-19,CNC-03,Akşam,CNC-03 soğutma pompası arızalandı,79,Makine Arızası,Makine Arızası,Makine Arızası
+133,2026-10-19,CNC-01,Gündüz,"CNC-01 malzeme gelmeyince ayar yapıldı ama iş yine durdu, malzeme bekleniyor",51,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+213,2026-10-19,CNC-04,Gündüz,"CNC-04 servo alarmi, operator de yoktu, bakim bekleniyor",108,Makine Arızası,Makine Arızası,Makine Arızası
+38,2026-10-20,CNC-06,Gece,CNC-0 takım ofset ayarı yapıldı,51,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+99,2026-10-20,CNC-04,Gece,cnc-04 bakim ekibi takvime gore kontrol yapti,36,Planlı Bakım,Planlı Bakım,Planlı Bakım
+214,2026-10-20,CNC-03,Akşam,cnc-03 paletler hazir degil forklift bekleniyor,27,Malzeme Bekleme,Diğer,Malzeme Bekleme
+256,2026-10-20,CNC-02,Gündüz,"CNC-02 icin bar stok bitti, ikmal bekleniyor",70,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+268,2026-10-20,CNC-03,Akşam,CNC-03 yeni sipariş için hazırlık ve ayar,62,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+39,2026-10-21,CNC-02,Gündüz,cnc-02 paletler hazır değil forklift bekleniyor,37,Malzeme Bekleme,Diğer,Malzeme Bekleme
+57,2026-10-21,CNC-05,Gece,"CNC-05 surekli isiniyor, teknik servis cagrildi",45,Makine Arızası,Diğer,Makine Arızası
+114,2026-10-21,CNC-04,Akşam,CNC-04 takim ofset ayari yapildi,19,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+163,2026-10-21,CNC-06,Akşam,"cnc-06 hammadde geç geldi, opr boşta bekledi",142,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+220,2026-10-21,CNC-01,Gece,"CNC-01 malzeme gelmeyince ayar yapıldı ama iş yine durdu, malzeme bekleniyor",50,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+16,2026-10-22,CNC-05,Gündüz,cnc-05 takım ofset ayarı yapıldı,42,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+74,2026-10-22,CNC-04,Gece,CNC-04 takim degistirici sikisti,212,Makine Arızası,Diğer,Makine Arızası
+166,2026-10-22,CNC-01,Gece,cnc-01 iş emri için gerekli parçalar hazır değil,51,Malzeme Bekleme,Diğer,Malzeme Bekleme
+177,2026-10-22,CNC-01,Gündüz,"CNC-01 malzeme gelmeyince ayar yapildi ama is yine durdu, malzeme bekleniyor",36,Malzeme Bekleme,Malzeme Bekleme,Malzeme Bekleme
+19,2026-10-23,CNC-02,Gece,CNC-02 is emri icin gerekli parcalar hazir degil,28,Malzeme Bekleme,Diğer,Malzeme Bekleme
+25,2026-10-23,CNC-02,Gündüz,"CNC-02 program yükleme ve ayar, ardından kalıp ısınma beklendi",47,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+33,2026-10-23,CNC-01,Akşam,"cnc-01 mengene çeneleri değiştirildi, sıfırlama yapıldı",24,Ayar/Kalıp Değişimi,Diğer,Ayar/Kalıp Değişimi
+90,2026-10-23,CNC-04,Gündüz,"CNC-04 bakım sırasında yağ kaçağı görüldü, makine kapatıldı",103,Makine Arızası,Planlı Bakım,Makine Arızası
+205,2026-10-23,CNC-04,Gece,CNC-04 yeni iş için kalıp değişimi yapıldı,41,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi,Ayar/Kalıp Değişimi
+251,2026-10-23,CNC-06,Gündüz,"CNC-06 servo alarmi, opr de yoktu, bakim bekleniyor",91,Makine Arızası,Makine Arızası,Makine Arızası

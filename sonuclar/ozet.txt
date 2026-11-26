@@ -1,0 +1,34 @@
+Toplam kayıt: 300  |  Toplam duruş: 18096 dk (301.6 saat)
+
+[tahmin_baseline] Doğruluk: %60.0  (n=300)
+           Kategori  Kesinlik  Duyarlılık   F1  Destek
+     Makine Arızası      0.91        0.30 0.46      69
+    Malzeme Bekleme      1.00        0.53 0.69      55
+Ayar/Kalıp Değişimi      1.00        0.62 0.77      56
+      Kalite Sorunu      0.83        0.78 0.80      45
+       Planlı Bakım      0.50        0.86 0.63      22
+ Personel Eksikliği      1.00        0.52 0.68      25
+              Diğer      0.23        1.00 0.38      28
+
+[tahmin_llm] Doğruluk: %96.0  (n=300)
+           Kategori  Kesinlik  Duyarlılık   F1  Destek
+     Makine Arızası      0.88        1.00 0.94      69
+    Malzeme Bekleme      1.00        1.00 1.00      55
+Ayar/Kalıp Değişimi      1.00        1.00 1.00      56
+      Kalite Sorunu      1.00        0.93 0.97      45
+       Planlı Bakım      1.00        1.00 1.00      22
+ Personel Eksikliği      1.00        1.00 1.00      25
+              Diğer      0.86        0.68 0.76      28
+
+Pareto kaynağı: tahmin_llm
+                     Toplam dk  Pay %  Kümülatif %
+tahmin_llm                                        
+Makine Arızası            8771   48.5         48.5
+Malzeme Bekleme           3112   17.2         65.7
+Ayar/Kalıp Değişimi       2180   12.0         77.7
+Planlı Bakım              1524    8.4         86.1
+Kalite Sorunu             1442    8.0         94.1
+Personel Eksikliği         630    3.5         97.6
+Diğer                      437    2.4        100.0
+
+En büyük kayıp nedeni: Makine Arızası (toplam duruşun %48.5'i)

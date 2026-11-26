@@ -1,0 +1,68 @@
+Sen bir üretim süreçleri analistisin. Aşağıdaki CNC tezgâhı duruş kayıtlarını, serbest metne bakarak
+şu kategorilerden TAM OLARAK BİRİNE ata:
+
+- Makine Arızası
+- Malzeme Bekleme
+- Ayar/Kalıp Değişimi
+- Kalite Sorunu
+- Planlı Bakım
+- Personel Eksikliği
+- Diğer
+
+Kurallar:
+- Metinde birden fazla neden geçiyorsa duruşun ASIL (tetikleyici) nedenini seç.
+- Metin neden hakkında bilgi vermiyorsa "Diğer" seç.
+- Yazım hatalarını ve Türkçe karakter eksikliklerini yok say.
+- Çıktı SADECE CSV satırları olsun: kayit_id,kategori  (başlık satırı yok, açıklama yok, kategori adını listedeki gibi yaz).
+
+Kayıtlar (kayit_id | metin):
+42 | CNC-06 personel hastalandı, yerine atama yapılmadı
+78 | CNC-06 yeni modele geçildi, program yüklendi ve denendi
+91 | CNC-04 bakım ırasında yağ kaçağı görüldü, makine kapatıldı
+170 | CNC-03 vardiya amiri olmadigi icin is baslamadi
+173 | CNC-01 kesici takım kırıldı, mil ucu hasar gördü
+201 | cnc-06 operatör eksikliği nedeniyle planlı bakım ertelendi, makine boşta
+296 | CNC-03 tezgah çalışmıyor
+298 | cnc-04 eksen sürücü hatası, tekrar tekrar durdu
+34 | CNC-01 kontrol paneli dondu reset atildi
+85 | cnc-04 servoalarmı, operatör de yoktu, bakım bekleniyor
+162 | CNC-05 sürekli ısınıyor, teknik servis çağrıldı
+231 | CNC-01 iş emri için gerekli parçalar hazır değil
+239 | cnc-04 vardiya amiri olmadığı için iş başlamadı
+95 | cnc-02 yıllık revizyon programı kapsamında durdu
+191 | CNC-04 yağ basıncı düştü, ustabaşı müdahae etti
+250 | CNC-04 numune uygunsuz çıktı, parti bekletildi
+15 | CNC-06 program yükleme ve ayar, ardından kalıp ısınma beklendi
+66 | CNC-04 farkli olculu parcaya gecis, takimlar yenilendi
+180 | cnc-06 tedarikçiden gelen çubuklar daha ulaşmadı
+224 | cnc-05 operatör yok, vardiya eksik
+36 | cnc-06 program degisikligi ve parca ayari
+62 | cnc-06 hammadde geç geldi, operatör boşta bekledi
+129 | CNC-05 operator egitimde is basinda kimse yok
+136 | CNC-01 bakım ekibi takvime göre kntrol yaptı
+176 | CNC-02 ilk parça ölçü dışı çıktı, kalite onayı bekleniyor
+199 | CNC-01 servo alarmı, operatör de yoktu, bakım ekleniyor
+283 | cnc-02 üretilen parçalar şablona uymadı, müdür onayı bekleniyor
+122 | CNC-03 soğutma pompası arızalandı
+133 | CNC-01 malzeme gelmeyince ayar yapıldı ama iş yine durdu, malzeme bekleniyor
+213 | CNC-04 servo alarmi, operator de yoktu, bakim bekleniyor
+38 | CNC-0 takım ofset ayarı yapıldı
+99 | cnc-04 bakim ekibi takvime gore kontrol yapti
+214 | cnc-03 paletler hazir degil forklift bekleniyor
+256 | CNC-02 icin bar stok bitti, ikmal bekleniyor
+268 | CNC-03 yeni sipariş için hazırlık ve ayar
+39 | cnc-02 paletler hazır değil forklift bekleniyor
+57 | CNC-05 surekli isiniyor, teknik servis cagrildi
+114 | CNC-04 takim ofset ayari yapildi
+163 | cnc-06 hammadde geç geldi, opr boşta bekledi
+220 | CNC-01 malzeme gelmeyince ayar yapıldı ama iş yine durdu, malzeme bekleniyor
+16 | cnc-05 takım ofset ayarı yapıldı
+74 | CNC-04 takim degistirici sikisti
+166 | cnc-01 iş emri için gerekli parçalar hazır değil
+177 | CNC-01 malzeme gelmeyince ayar yapildi ama is yine durdu, malzeme bekleniyor
+19 | CNC-02 is emri icin gerekli parcalar hazir degil
+25 | CNC-02 program yükleme ve ayar, ardından kalıp ısınma beklendi
+33 | cnc-01 mengene çeneleri değiştirildi, sıfırlama yapıldı
+90 | CNC-04 bakım sırasında yağ kaçağı görüldü, makine kapatıldı
+205 | CNC-04 yeni iş için kalıp değişimi yapıldı
+251 | CNC-06 servo alarmi, opr de yoktu, bakim bekleniyor

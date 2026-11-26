@@ -1,0 +1,68 @@
+Sen bir üretim süreçleri analistisin. Aşağıdaki CNC tezgâhı duruş kayıtlarını, serbest metne bakarak
+şu kategorilerden TAM OLARAK BİRİNE ata:
+
+- Makine Arızası
+- Malzeme Bekleme
+- Ayar/Kalıp Değişimi
+- Kalite Sorunu
+- Planlı Bakım
+- Personel Eksikliği
+- Diğer
+
+Kurallar:
+- Metinde birden fazla neden geçiyorsa duruşun ASIL (tetikleyici) nedenini seç.
+- Metin neden hakkında bilgi vermiyorsa "Diğer" seç.
+- Yazım hatalarını ve Türkçe karakter eksikliklerini yok say.
+- Çıktı SADECE CSV satırları olsun: kayit_id,kategori  (başlık satırı yok, açıklama yok, kategori adını listedeki gibi yaz).
+
+Kayıtlar (kayit_id | metin):
+192 | CNC-05 servo alarmi, operator de yoktu, bakim bekleniyor
+20 | CNC-06 program değişikliği ve parça ayarı
+289 | CNC-01 ayar yapıldı fakat ilk arça ölçü dışı, kalite onayı alınamadı
+56 | CNC-06 ilk parça ölçü dışı çıktı, kalite onayı bekleniyor
+138 | CNC-02 hammadde geç geldi, operatör boşta bekledi
+153 | cnc-5 kesici takım kırıldı, mil ucu hasar gördü
+245 | cnc-06 ayar yapıldı fakat ilk parça ölçü dışı, kalite onayı alınamadı
+81 | CNC-02 garip ses geliyor, usta baktı durdurdu
+104 | CNC-03 mengene çeneleri değiştirildi, sıfırlama yapıldı
+10 | CNC-04 bakım sırasında yağ kaçağı görüldü, makine kapatıldı
+63 | CNC-05 iş emri için gerekli parçalar hazır değil
+190 | CNC-03 ham parça gelmedi, bekleme
+198 | cnc-01 ayar yapıldı fakat ilk parça ölçü dışı, kalite onayı alınamadı
+237 | CNC-02 bilinmeyen nedenle dakikalarca bekledi
+293 | CNC-03 tedarikçiden gelen çubuklar daha ulaşmadı
+102 | CNC-04 tedarikciden gelen cubuklar daha ulasmadi
+249 | CNC-02 vardiya amiri olmadigi icin is baslamadi
+276 | CNC-05 ilk parca olcu disi cikti, kalite onayi bekleniyor
+29 | cnc-06 garip ses geliyor, usta bakti durdurdu
+79 | CNC-01 durdu kontrol edildi
+121 | cnc-03 uretilen parcalar sablona uymadi, mudur onayi bekleniyor
+196 | CNC-05 tezgah çalışmıyor
+261 | CNC-06 olcu kontrolunde sapma goruldu, uretim durduruldu
+277 | cnc-06 malzeme sevkiyati gecikti, is durdu
+1 | cnc-06 ayar yapildi fakat ilk parca olcu disi, kalite onayi alinamadi
+64 | CNC-04 personel hastalandı, yerine atama yapılmadı
+209 | CNC-03 yağ basıncı düştü, ustabaşı müdahale etti
+272 | CNC-06 tedarikçiden gelen çubuklar daha ulaşmadı
+5 | CNC-05 kalıp değişimi sonrası ölçü tutmadı, kalite bekleniyor
+13 | CNC-06 için bar stok bitti, ikmal bekleniyor
+50 | CNC-04 takım değiştirici sıkıştı
+88 | cnc-06 bakım sırasında yağ kaçağı görüldü, makine kapatıldı
+184 | CNC-06 operator eksikligi nedeniyle planli bakim ertelendi, makine bosta
+206 | CNC-02 koruyucu bakım planı gereği duruş
+217 | CNC-06 personel hastalandı, yerine atama yapılmadı
+94 | cnc-01 hammadde geç geldi, operatör boşta bekledi
+105 | CNC-03 personel hastalandı, yerine atama yapılmadı
+116 | CNC-03 temizlik icin durduruldu
+195 | cnc-06 spindle motoru asiri isindi durdu
+45 | cnc-05 numune uygunsuz cikti, parti bekletildi
+155 | cnc-05 garip ses geliyor, usta baktı durdurdu
+221 | CNC-02 mengene ceneleri degistirildi, sifirlama yapildi
+118 | CNC-01 garip ses geliyor, usta baktı durdurdu
+40 | CNC-03 bakım sırasında yağ kaçağı görüldü, makine kapatıldı
+52 | CNC-05 yağ basıncı düştü, ustabaşı müdahale etti
+159 | CNC-04 depodan çıkış yapılmadı, iş başlayamadı
+161 | cnc-0 tezgah çalışmıyor
+164 | CNC-06 malzeme gelmeyince ayar yapildi ama is yine durdu, malzeme bekleniyor
+171 | CNC-05 bakım ekibi takvime göre kontrol yaptı
+285 | cnc-06 planli bakim yapildi

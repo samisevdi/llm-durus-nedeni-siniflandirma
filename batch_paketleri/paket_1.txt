@@ -1,0 +1,68 @@
+Sen bir üretim süreçleri analistisin. Aşağıdaki CNC tezgâhı duruş kayıtlarını, serbest metne bakarak
+şu kategorilerden TAM OLARAK BİRİNE ata:
+
+- Makine Arızası
+- Malzeme Bekleme
+- Ayar/Kalıp Değişimi
+- Kalite Sorunu
+- Planlı Bakım
+- Personel Eksikliği
+- Diğer
+
+Kurallar:
+- Metinde birden fazla neden geçiyorsa duruşun ASIL (tetikleyici) nedenini seç.
+- Metin neden hakkında bilgi vermiyorsa "Diğer" seç.
+- Yazım hatalarını ve Türkçe karakter eksikliklerini yok say.
+- Çıktı SADECE CSV satırları olsun: kayit_id,kategori  (başlık satırı yok, açıklama yok, kategori adını listedeki gibi yaz).
+
+Kayıtlar (kayit_id | metin):
+14 | CNC-06 operatör eğitimde iş başında kimse yok
+41 | CNC-02 eksen sürücü hatası, tekrar tekrar durdu
+147 | CNC-03 malzeme gelmeyince ayar yapıldı ama iş yine durdu, malzeme bekleniyor
+275 | CNC-04 mengene çeneleri değiştirildi, sıfırlama yapıldı
+297 | CNC-03 hammadde gec geldi, operator bosta bekledi
+9 | CNC-06 fikstür değişimi ve sıfır noktası ayarı
+53 | CNC-01 yag basinci dustu, ustabasi mudahale etti
+269 | CNC-04 tezgah çalışmıyor
+28 | CNC-04 program yükleme ve ayar, ardından kalıp ısınma beklendi
+65 | CNC-04 kesici takim kirildi, mil ucu hasar gordu
+84 | CNC-04 kalıp değişimi sonrası ölçü tutmadı, kalite bekleniyor
+87 | CNC-04 farkli olculu parcaya gecis, takimlar yenilendi
+160 | CNC-06 vardiya amiri olmadigi icin is baslamadi
+181 | cnc-05 depodan çıkış yapılmadı, iş başlayamadı
+215 | CNC-04 durdu kontrol edildi
+233 | cnc-03 garip ses geliyor, usta bakti durdurdu
+264 | CNC-02 operatör eksikliği ndeniyle planlı bakım ertelendi, makine boşta
+108 | cnc-01 aylik bakim kontrolu
+273 | CNC-02 alarm 2001 verdi, makine kilitlendi
+26 | cnc-04 bakım ekibi takvime göre kontrol yaptı
+77 | cnc-03 hammadde geç geldi, opr boşta bekledi
+100 | CNC-04 hammadde geç geldi, opratör boşta bekledi
+141 | CNC-0 ürün geçişi nedeniyle ayar
+178 | CNC-04 yeni iş için kalıp değişimi yapıldı
+202 | CNC-01 mengene çeneleri değiştirildi, sıfırlama yapıldı
+284 | CNC-06 çapak sorunu nedeniyle kalite durdurdu
+107 | cnc-06 farklı ölçülü parçaya geçiş, takımlar yenilendi
+128 | CNC-06 kısa süreli duruş
+157 | CNC-05 operatör eksikliği nedeniyle planlı bakım ertelendi, makine boşta
+35 | CNC-05 program yukleme ve ayar, ardindan kalip isinma beklendi
+46 | CNC-01 durdu kontrol edildi
+80 | CNC-04 yeni modele gecildi, program yuklendi ve denendi
+156 | cnc-05 ayar yapıldı fakat ilk parça ölçü dıı, kalite onayı alınamadı
+212 | CNC-03 malzeme sevkiyatı gecikti, iş durdu
+218 | cnc-01 tedarikçiden gelen çubuklar daha ulaşmadı
+247 | CNC-06 için bar stok bitti, ikmal bekleniyor
+248 | cnc-05 eksen sürücü hatası, tekrar tekrar durdu
+49 | CNC-06 alarm 2001 verdi, makine kilitlendi
+68 | cnc-06 kalıp değişimi sonrası ölçü tutmadı, kalite bekleniyor
+83 | cnc-03 program yukleme ve ayar, ardindan kalip isinma beklendi
+119 | CNC-02 surekli isiniyor, teknik servis cagrildi
+120 | CNC-01 kesici takim kirildi, mil ucu hasar gordu
+126 | CNC-02 sevk irsaliyesi bekleniyor, iş yok
+216 | cnc-04 kesici takım kırıldı, mil ucu hasar gördü
+263 | CNC-06 tezgah çalışmıyor
+132 | cnc-05 program yukleme ve ayar, ardindan kalip isinma beklendi
+137 | CNC-04 aylık bakım kontrolü
+194 | CNC-01 durdu kontrol edildi
+207 | CNC-02 mengene çeneleri değiştirildi, sıfırlama yapıldı
+255 | CNC-03 numune uygunsuz çıktı, parti bekletildi

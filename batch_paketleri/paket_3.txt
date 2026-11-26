@@ -1,0 +1,68 @@
+Sen bir üretim süreçleri analistisin. Aşağıdaki CNC tezgâhı duruş kayıtlarını, serbest metne bakarak
+şu kategorilerden TAM OLARAK BİRİNE ata:
+
+- Makine Arızası
+- Malzeme Bekleme
+- Ayar/Kalıp Değişimi
+- Kalite Sorunu
+- Planlı Bakım
+- Personel Eksikliği
+- Diğer
+
+Kurallar:
+- Metinde birden fazla neden geçiyorsa duruşun ASIL (tetikleyici) nedenini seç.
+- Metin neden hakkında bilgi vermiyorsa "Diğer" seç.
+- Yazım hatalarını ve Türkçe karakter eksikliklerini yok say.
+- Çıktı SADECE CSV satırları olsun: kayit_id,kategori  (başlık satırı yok, açıklama yok, kategori adını listedeki gibi yaz).
+
+Kayıtlar (kayit_id | metin):
+43 | cnc-01 spindle motoru aşırı ısındı durdu
+146 | cnc-01 yıllık revizyon programı kapsamında durdu
+31 | cnc-05 hammadde gec geldi, operator bosta bekledi
+32 | CNC-02 capak sorunu nedeniyle kalite durdurdu
+97 | CNC-03 takım değiştirici sıkıştı
+125 | cnc-05 kesici takım kırıldı, mil ucu hsar gördü
+140 | CNC-04 yarı mamul önceki istasyondan gelmedi
+154 | CNC-03 sürekli ısınıyor, teknik servis çağrıldı
+211 | CNC-02 aylık bakım kontrolü
+241 | CNC-06 hidrolik yağ kaçırıyor makine durdu
+282 | CNC-01 program değişikliği ve parça ayarı
+290 | CNC-05 opr izinli yerine kimse atanmadi
+24 | CNC-04 planlı bakım yapıldı
+142 | CNC-01 paletler hazır değil forklift bekleniyor
+186 | CNC-06 setup ve ilk arça ayarı
+238 | cnc-06 tolerans dışı ölçü, kalite müdahalesi
+280 | cnc-04 kalıp değişimi sonrası ölçü tutmadı, kalite bekleniyor
+4 | CNC-04 tatbikat nedeniyle genel durma
+44 | cnc-02 bakım sırasında yağ kaçağı görüldü, makine kapatıldı
+76 | CNC-05 personel hastalandi, yerine atama yapilmadi
+143 | CNC-01 üretilen parçalar şablona uymadı, müdür onayı bekleniyor
+185 | CNC-04 eni iş için kalıp değişimi yapıldı
+286 | cnc-04 urun gecisi nedeniyle ayar
+73 | CNC-01 urun gecisi nedeniyle ayar
+82 | CNC-06 yeni modele geçildi, program yüklendi ve denendi
+98 | CNC-04 hammadde gelmedi depoda bekleniyor
+127 | cnc-01 farkli olculu parcaya gecis, takimlar yenilendi
+144 | cnc-05 takım ofset ayarı yapıldı
+288 | CNC-01 malzeme gelmeyince ayar yapıldı ama iş yine durdu, malzeme bekleniyor
+8 | cnc-03 yüzey pürüzlülüğü tutmadı, kalite kontrol çağrıldı
+27 | CNC-02 tedarikciden gelen cubuklar daha ulasmadi
+54 | CNC-04 setup ve ilk parça ayarı
+106 | CNC-02 personel hastalandi, yerine atama yapilmadi
+109 | CNC-03 ham parça gelmedi, bekleme
+197 | cnc-04 temizlik icin durduruldu
+279 | CNC-03 için bar stok bitti,ikmal bekleniyor
+294 | cnc-05 servo alarmi, operator de yoktu, bakim bekleniyor
+299 | cnc-06 yillik revizyon programi kapsaminda durdu
+30 | cnc-01 servo alarmı verdi, elektrikçi bekleniyor
+92 | CNC-05 mengene çeneleri değiştirildi, sıfırlama yapıldı
+123 | CNC-01 yuzey puruzlulugu tutmadi, kalite kontrol cagrildi
+188 | CNC-01 kalıp değişimi sonrası ölçü tutmadı, kalite bekleniyor
+219 | CNC-01 ürün geçişi nedeniyle ayar
+134 | cnc-02 bakım sırasında yağ kaçağı görüldü, makine kapatıldı
+225 | CNC-02 eksen surucu hatsi, tekrar tekrar durdu
+252 | cnc-04 durdu kontrol edildi
+300 | CNC-04 aylık bakım kontrolü
+11 | CNC-06 sogutma pompasi arizalandi
+23 | cnc-05 ölçü kontrolünde sapma görüldü, üretim durduruldu
+115 | CNC-03 malzeme sevkiyati gecikti, is durdu

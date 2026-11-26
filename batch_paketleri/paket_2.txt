@@ -1,0 +1,68 @@
+Sen bir üretim süreçleri analistisin. Aşağıdaki CNC tezgâhı duruş kayıtlarını, serbest metne bakarak
+şu kategorilerden TAM OLARAK BİRİNE ata:
+
+- Makine Arızası
+- Malzeme Bekleme
+- Ayar/Kalıp Değişimi
+- Kalite Sorunu
+- Planlı Bakım
+- Personel Eksikliği
+- Diğer
+
+Kurallar:
+- Metinde birden fazla neden geçiyorsa duruşun ASIL (tetikleyici) nedenini seç.
+- Metin neden hakkında bilgi vermiyorsa "Diğer" seç.
+- Yazım hatalarını ve Türkçe karakter eksikliklerini yok say.
+- Çıktı SADECE CSV satırları olsun: kayit_id,kategori  (başlık satırı yok, açıklama yok, kategori adını listedeki gibi yaz).
+
+Kayıtlar (kayit_id | metin):
+259 | CNC-06 mengene çeneleri değiştirildi, sıfırlama yapıldı
+270 | CNC-02 elektrik kesintisi
+3 | cnc-06 hatalı parça tespit edildi, parti ayrıştırıldı
+111 | CNC-02 personel hastalandı, yerine atama yapılmadı
+292 | cnc-05 durdu kontrol edildi
+169 | CNC-06 alarm 2001 verd, makine kilitlendi
+183 | cnc-05 malzeme gelmeyince ayar yapildi ama is yine durdu, malzeme bekleniyor
+204 | CNC-04 yeni modele gecildi, program yuklendi ve denendi
+227 | CNC-06 bakım sırasında yağ kaçağı görüldü, makine kapatıldı
+260 | CNC-05 ayar yapildi fakat ilk parca olcu disi, kalite onayi alinamadi
+295 | CNC-04 operator mola uzadi makine bosta
+130 | CNC-01 ürün geçişi nedeniyle ayar
+175 | CNC-04 program değişikliği ve parça ayarı
+232 | CNC-03 servo alarmi, operator de yoktu, bakim bekleniyor
+235 | CNC-01 malzeme sevkiyatı gecikti, iş durdu
+7 | CNC-02 ham parca gelmedi, bekleme
+60 | cnc-03 is emri icin gerekli parcalar hazir degil
+151 | CNC-06 operator egitime is basinda kimse yok
+274 | CNC-01 ham parca gelmedi, bekleme
+21 | CNC-02 opeator eksikligi nedeniyle planli bakim ertelendi, makine bosta
+55 | CNC-04 kalıp değişimi sonrası ölçü tutmadı, kalite bekleniyor
+86 | CNC-03 bakim sirasinda yag kacagi goruldu, makine kapatildi
+135 | CNC-01 farklı ölçülü parçaya geçiş, takımlar yenilendi
+262 | cnc-06 hidrolik yag kaciriyor makine durdu
+17 | CNC-05 spindle motoru asiri isindi durdu
+59 | cnc-06 program yükleme ve ayar, ardından kalıp ısınma beklendi
+75 | CNC-04 mengene ceneleri degistiildi, sifirlama yapildi
+112 | cnc-03 spindle motoru asiri isindi durdu
+131 | CNC-04 bakım sırasında yağ kaçağı görüldü, makine kapatıldı
+242 | CNC-04 hidrolik yağ kaçırıyr makine durdu
+243 | CNC-03 tolerans dışı ölçü, kalite müdahalesi
+257 | CNC-02 servo alarmı, operatör de yoktu, bakım bekleniyor
+267 | CNC-06 sebebi belirtilmedi durdu
+287 | CNC-04 sevk irsaliyesi bekleniyor, iş yok
+291 | CNC-01 durdu kontrol edildi
+93 | cnc-05 olcu kontrolunde sapma goruldu, uretim durduruldu
+223 | CNC-04 bilinmeyen nedenle dakikalarca bekledi
+228 | CNC-05 periyodik bakım, soğutma sıvısı değişimi
+271 | CNC-03 hammadde geç geldi, operatör boşta bekledi
+103 | CNC-02 soğutma pompası arızalandı
+189 | CNC-04 bakim sirasinda yag kacagi goruldu, makine kapatildi
+193 | CNC-06 farkli olculu parcaya gecis, takimlar yenilendi
+230 | CNC-06 tezgah calismiyor
+281 | CNC-01 yeni is icin kalip degisimi yapildi
+6 | CNC-06 kontrol paneli dondu reset atıldı
+89 | CNC-02 tezgah çalışmıyor
+150 | CNC-04 ham parca gelmedi, bekleme
+179 | CNC-02 servo alarmı, operatör de yoktu, bakım bekleniyor
+240 | CNC-03 tezgah çalışmıyor
+258 | CNC-01 fikstür değişimi ve sıfır noktası ayarı
